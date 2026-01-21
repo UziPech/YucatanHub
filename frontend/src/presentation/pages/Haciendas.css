@@ -1,0 +1,106 @@
+/**
+ * Estilos: Haciendas Page
+ */
+
+.haciendas-page {
+    min-height: 100vh;
+    padding: calc(80px + var(--space-2xl)) 0 var(--space-3xl);
+    background: var(--crema);
+}
+
+/* === HEADER === */
+.page-header {
+    text-align: center;
+    margin-bottom: var(--space-3xl);
+}
+
+.page-header h1 {
+    font-size: var(--text-4xl);
+    color: var(--azul-profundo);
+    margin-bottom: var(--space-md);
+}
+
+.page-description {
+    font-size: var(--text-lg);
+    color: var(--gris-claro);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* === COUNT === */
+.haciendas-count {
+    text-align: center;
+    margin-bottom: var(--space-xl);
+    font-size: var(--text-lg);
+    color: var(--gris-texto);
+}
+
+.haciendas-count strong {
+    color: var(--verde-henequen);
+    font-weight: 700;
+}
+
+/* === GRID === */
+.haciendas-grid {
+    margin-top: var(--space-2xl);
+}
+
+/* === LOADING STATE === */
+.loading-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 400px;
+    gap: var(--space-lg);
+}
+
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 4px solid var(--arena);
+    border-top-color: var(--verde-henequen);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.loading-state p {
+    font-size: var(--text-lg);
+    color: var(--gris-claro);
+}
+
+/* === ERROR STATE === */
+.error-state {
+    text-align: center;
+    padding: var(--space-3xl);
+    background: rgba(193, 68, 14, 0.1);
+    border-radius: var(--radius-lg);
+    margin: var(--space-2xl) 0;
+}
+
+.error-state p {
+    font-size: var(--text-lg);
+    color: var(--rojo-terracota);
+    margin: 0;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+    .haciendas-page {
+        padding-top: calc(60px + var(--space-xl));
+    }
+
+    .page-header h1 {
+        font-size: var(--text-3xl);
+    }
+
+    .haciendas-grid {
+        grid-template-columns: 1fr;
+    }
+}

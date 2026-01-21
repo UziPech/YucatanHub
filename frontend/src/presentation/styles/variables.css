@@ -1,0 +1,93 @@
+/**
+ * Variables CSS - Sistema de Diseño YucatanHub
+ * Paleta de colores: Apple-style + Toque Yucateco
+ */
+
+:root {
+  /* === COLORES YUCATECOS === */
+  --crema: #F5F1E8;
+  --arena: #E8DCC4;
+  --madera-clara: #D4A574;
+  --madera-oscura: #8B6F47;
+  --azul-profundo: #1A365D;
+  
+  /* === ACENTOS === */
+  --verde-henequen: #6B8E23;
+  --rojo-terracota: #C1440E;
+  --dorado: #D4AF37;
+  
+  /* === APPLE-STYLE === */
+  --gris-suave: #F5F5F7;
+  --gris-texto: #1D1D1F;
+  --gris-claro: #86868B;
+  --azul-link: #0071E3;
+  --blanco: #FFFFFF;
+  --negro: #000000;
+  
+  /* === GRADIENTES === */
+  --gradiente-cielo-tierra: linear-gradient(
+    to bottom,
+    #87CEEB 0%,
+    #F5F1E8 50%,
+    #D4A574 100%
+  );
+  
+  --gradiente-card: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.9) 0%,
+    rgba(245, 241, 232, 0.8) 100%
+  );
+  
+  /* === SOMBRAS === */
+  --sombra-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --sombra-md: 0 4px 16px rgba(0, 0, 0, 0.1);
+  --sombra-lg: 0 8px 32px rgba(0, 0, 0, 0.12);
+  --sombra-xl: 0 12px 40px rgba(0, 0, 0, 0.15);
+  
+  /* === TIPOGRAFÍA === */
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  
+  /* Tamaños */
+  --text-xs: 0.75rem;    /* 12px */
+  --text-sm: 0.875rem;   /* 14px */
+  --text-base: 1rem;     /* 16px */
+  --text-lg: 1.125rem;   /* 18px */
+  --text-xl: 1.25rem;    /* 20px */
+  --text-2xl: 1.5rem;    /* 24px */
+  --text-3xl: 1.875rem;  /* 30px */
+  --text-4xl: 2.25rem;   /* 36px */
+  --text-5xl: 3rem;      /* 48px */
+  
+  /* === ESPACIADO === */
+  --space-xs: 0.25rem;   /* 4px */
+  --space-sm: 0.5rem;    /* 8px */
+  --space-md: 1rem;      /* 16px */
+  --space-lg: 1.5rem;    /* 24px */
+  --space-xl: 2rem;      /* 32px */
+  --space-2xl: 3rem;     /* 48px */
+  --space-3xl: 4rem;     /* 64px */
+  
+  /* === BORDES === */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+  --radius-full: 9999px;
+  
+  /* === TRANSICIONES === */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+  
+  /* === Z-INDEX === */
+  --z-base: 0;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-fixed: 300;
+  --z-modal-backdrop: 400;
+  --z-modal: 500;
+  --z-popover: 600;
+  --z-tooltip: 700;
+}

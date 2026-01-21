@@ -1,0 +1,196 @@
+/**
+ * Estilos: HaciendaDetails
+ */
+
+.details-page {
+    min-height: 100vh;
+    background-color: #F5F7FA;
+    padding-bottom: 4rem;
+}
+
+/* === HERO === */
+.details-hero {
+    height: 60vh;
+    min-height: 400px;
+    background: linear-gradient(135deg, #E8DCC4 0%, #D4A574 100%);
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    padding-bottom: 4rem;
+}
+
+.details-hero .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+}
+
+.details-hero .hero-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+
+.details-hero h1 {
+    font-size: 3.5rem;
+    margin: 0 0 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.details-hero .location {
+    font-size: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    opacity: 0.9;
+}
+
+/* === CONTENT === */
+.details-content {
+    margin-top: -3rem;
+    position: relative;
+    z-index: 3;
+}
+
+.main-info {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+}
+
+.info-card {
+    background: white;
+    border-radius: 16px;
+    padding: 2.5rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.overview h2 {
+    color: #1A365D;
+    margin-bottom: 1.5rem;
+    font-size: 1.75rem;
+}
+
+.description {
+    color: #4A5568;
+    line-height: 1.8;
+    font-size: 1.1rem;
+    margin-bottom: 2.5rem;
+}
+
+/* === STATS GRID === */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.stat-item {
+    background: #F8FAFC;
+    padding: 1.5rem;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    border: 1px solid #E2E8F0;
+}
+
+.stat-item .label {
+    font-size: 0.875rem;
+    color: #718096;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.stat-item .value {
+    font-size: 1.25rem;
+    color: #2D3748;
+    font-weight: 600;
+}
+
+/* === SIDEBAR === */
+.booking-card {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 100px;
+}
+
+.booking-card h3 {
+    color: #1A365D;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.price-tag {
+    background: #F0FFF4;
+    border: 1px solid #C6F6D5;
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.price-tag .label {
+    display: block;
+    font-size: 0.875rem;
+    color: #2F855A;
+    margin-bottom: 0.5rem;
+}
+
+.price-tag .amount {
+    display: block;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #276749;
+}
+
+.benefits-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem;
+}
+
+.benefits-list li {
+    padding: 0.75rem 0;
+    color: #4A5568;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.benefits-list li:last-child {
+    border-bottom: none;
+}
+
+/* === LOADING & ERROR === */
+.loading-center,
+.error-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 100px;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 900px) {
+    .main-info {
+        grid-template-columns: 1fr;
+    }
+
+    .details-hero {
+        height: 40vh;
+    }
+
+    .details-hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .booking-card {
+        position: static;
+    }
+}
